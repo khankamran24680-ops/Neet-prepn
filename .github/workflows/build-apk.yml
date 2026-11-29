@@ -1,4 +1,4 @@
-name: Build NEET Prep APK
+name: Build NeeT BATmAN APK
 
 on:
   push:
@@ -93,7 +93,7 @@ jobs:
               <application
                   android:allowBackup="true"
                   android:icon="@mipmap/ic_launcher"
-                  android:label="NEET Prep"
+                  android:label="NeeT BATmAN"
                   android:theme="@style/AppTheme"
                   android:usesCleartextTraffic="false">
                   <activity
@@ -230,6 +230,6 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: NEET-Prep-APK
+          name: NeeT-BATmAN-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           
