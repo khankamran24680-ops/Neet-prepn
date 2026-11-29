@@ -15,7 +15,6 @@ jobs:
         run: |
           mkdir -p app/src/main/assets app/src/main/java/com/neetprep/app app/src/main/res/values app/src/main/res/mipmap-xxxhdpi
           unzip -q "neet-app (4).zip" -d app/src/main/assets
-          
           cp app/src/main/assets/icons/i512.png app/src/main/res/mipmap-xxxhdpi/ic_launcher.png || cp app/src/main/assets/icons/i192.png app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
 
           cat << 'EOF' > settings.gradle
@@ -81,11 +80,9 @@ jobs:
           }
 
           dependencies {
-            implementation(platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
-            implementation 'androidx.appcompat:appcompat:1.7.0'
-            implementation 'androidx.webkit:webkit:1.11.0'
-          }
-
+              implementation(platform('org.jetbrains.kotlin:kotlin-bom:1.8.22'))
+              implementation 'androidx.appcompat:appcompat:1.7.0'
+              implementation 'androidx.webkit:webkit:1.11.0'
           }
           EOF
 
@@ -235,3 +232,4 @@ jobs:
         with:
           name: NEET-Prep-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+          
