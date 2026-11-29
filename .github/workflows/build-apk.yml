@@ -14,7 +14,8 @@ jobs:
       - name: Prepare Android Project
         run: |
           mkdir -p app/src/main/assets app/src/main/java/com/neetprep/app app/src/main/res/values app/src/main/res/mipmap-xxxhdpi
-          unzip -q neet-app.zip -d app/src/main/assets
+          unzip -q "neet-app (4).zip" -d app/src/main/assets
+          
           cp app/src/main/assets/icons/i512.png app/src/main/res/mipmap-xxxhdpi/ic_launcher.png || cp app/src/main/assets/icons/i192.png app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
 
           cat << 'EOF' > settings.gradle
